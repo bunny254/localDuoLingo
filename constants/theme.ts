@@ -40,6 +40,8 @@ export const components = {
     horizontalInset: spacing[5],
     iconFrame: spacing[12],
     itemPaddingVertical: spacing[2],
+    radius: spacing[6],
+    borderTopColor: colors.border,
   },
 } as const;
 
